@@ -1,0 +1,135 @@
+/* === HEADER === */
+.header {
+  background: black;
+  position: relative;
+  z-index: 10;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #f28c38;
+}
+
+.icons i {
+  color: #fff;
+  margin: 0 8px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-size: 20px;
+}
+
+.icons i:hover {
+  color: #f28c38;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* === Offcanvas === */
+.offcanvas-right {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.offcanvas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.offcanvas-body {
+  padding: 20px;
+}
+
+.offcanvas-body ul {
+  list-style: none;
+  padding: 0;
+}
+
+.offcanvas-body li {
+  margin-bottom: 12px;
+}
+
+.offcanvas-body a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.offcanvas-body a:hover {
+  text-decoration: underline;
+}
+
+/* === Адаптивность === */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none !important;
+  }
+
+  .menu-toggle {
+    display: inline-block;
+  }
+}
+.lang-btn {
+  background-color: transparent;
+  border: 1px solid #ccc;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+.lang-btn:hover,
+.lang-btn:focus {
+  background-color: #e2e6ea;
+  outline: none;
+}
+
+.lang-btn.active {
+  border-color: #007bff;
+  background-color: #cce5ff;
+}

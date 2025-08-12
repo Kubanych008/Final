@@ -1,0 +1,51 @@
+.logo-slider {
+  background-color: white;
+  padding: 20px 0 10px; /* чуть меньше снизу */
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.logo-slider .swiper {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.logo-slider .swiper-wrapper {
+  align-items: center; /* выровнять слайды по вертикали */
+}
+
+.logo-slider .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 206px; /* фиксированная высота для слайдов */
+  box-sizing: border-box;
+}
+
+.logo-slider .logo-img {
+  height: 206px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  max-width: 100%;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+  .logo-slider .swiper-slide {
+    height: 180px;
+  }
+  .logo-slider .logo-img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 576px) {
+  .logo-slider .swiper-slide {
+    height: 140px;
+  }
+  .logo-slider .logo-img {
+    height: 140px;
+  }
+}

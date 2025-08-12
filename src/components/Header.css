@@ -1,0 +1,452 @@
+.header-wrapper {
+  width: 100%;
+  height: 875px; /* как ты указал */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.header-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 100px; /* чтобы текст опустился ниже */
+  max-width: 600px;
+}
+
+.header-content h1 {
+  font-family: 'Montserrat', sans-serif; /* если используешь этот шрифт */
+}
+
+.header-content p {
+  font-size: 1.1rem;
+}
+
+.btn-warning {
+  background-color: #ff7a00; 
+  border: none;
+  width: 180px;
+  height: 52px;
+}
+
+input.form-control {
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  border: none;
+}
+
+input.form-control::placeholder {
+  color: #ddd;
+}
+/* Навигация — ссылки становятся оранжевыми и чуть подчеркиваются при hover */
+nav a {
+  color: white;
+  transition: color 0.3s ease, text-decoration-color 0.3s ease;
+  text-decoration: underline transparent;
+  cursor: pointer;
+}
+
+nav a:hover {
+  color: orange;
+  text-decoration-color: orange;
+}
+
+/* Кнопка — при hover меняем фон и цвет */
+.header-content button.btn-warning {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-content button.btn-warning:hover {
+  background-color: #ff7f00; /* более насыщенный оранжевый */
+  color: white;
+  cursor: pointer;
+}
+
+/* Иконки справа — плавный эффект */
+.d-flex.align-items-center.gap-3 i {
+  color: white;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.d-flex.align-items-center.gap-3 i:hover {
+  color: orange;
+}
+.nav-link {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  padding-bottom: 4px;
+  cursor: pointer;
+  transition:
+    color 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Нижняя линия через псевдоэлемент для анимации */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: orange;
+  transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 1px;
+}
+
+/* Ховер эффект */
+.nav-link:hover {
+  color: orange;
+  transform: scale(1.05);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  color: #333;
+  border-radius: 8px;
+  padding: 30px;
+  max-width: 400px;
+  width: 90%;
+  position: relative;
+}
+
+.modal-content h2 {
+  margin-bottom: 20px;
+}
+
+.modal-content form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.modal-content form button {
+  width: 100%;
+  padding: 12px;
+  background: orange;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999;
+}
+
+.modal-content h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-content input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.modal-content button {
+  padding: 10px;
+  background-color: #f28c38;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background-color: #e07b2e;
+}
+
+.modal-content p {
+  font-size: 12px;
+  color: #666;
+  margin-top: 10px;
+}
+
+.modal-content p span {
+  text-decoration: underline;
+}
+
+.header-wrapper {
+  position: relative;
+  background-size: cover;
+  min-height: 400px;
+}
+
+.header-content {
+  margin-top: 50px;
+}/* --- Модальное окно: затемнённый фон --- */
+
+/* --- Анимации --- */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.offcanvas-right {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  background: #fff;
+  color: #000;
+  z-index: 1050;
+  transition: all 0.3s ease;
+  padding: 20px;
+  box-shadow: -2px 0 5px rgba(0,0,0,0.2);
+}
+
+.offcanvas-right.show {
+  right: 0;
+}
+
+.offcanvas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.offcanvas-header h5 {
+  margin: 0;
+  font-weight: bold;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.offcanvas-body {
+  margin-top: 20px;
+}
+
+.offcanvas-body ul {
+  list-style: none;
+  padding: 0;
+}
+
+.offcanvas-body li {
+  margin: 15px 0;
+}
+
+.offcanvas-body li a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.2s ease;
+}
+
+.offcanvas-body li a:hover {
+  color: orange;
+}
+/* --- Базовые стили уже есть --- */
+
+/* --- Телефон (макс. ширина 600px) --- */
+@media (max-width: 600px) {
+  .header-wrapper {
+    height: auto; /* чтобы высота подстраивалась */
+    padding: 20px 10px;
+  }
+
+  .header-content {
+    max-width: 100%;
+    padding-top: 60px;
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  .header-content h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+
+  .header-content p {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  nav {
+    display: none; /* спрячем навигацию на телефоне */
+  }
+
+  .d-flex.align-items-center.gap-3 {
+    gap: 10px;
+  }
+
+  .input-group.input-group-sm {
+    width: 100%;
+  }
+
+  .btn-warning {
+    width: 100%;
+    font-size: 1rem;
+    padding: 10px 0;
+  }
+}
+
+/* --- Планшет (ширина от 601px до 900px) --- */
+@media (min-width: 601px) and (max-width: 900px) {
+  .header-wrapper {
+    height: 600px;
+    padding: 30px 20px;
+  }
+
+  .header-content {
+    max-width: 80%;
+    padding-top: 80px;
+  }
+
+  .header-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .header-content p {
+    font-size: 1.05rem;
+  }
+
+  nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap; /* если не помещается, переносим */
+  }
+
+  .input-group.input-group-sm {
+    width: 250px;
+  }
+
+  .btn-warning {
+    padding: 10px 20px;
+  }
+}
+
+/* --- Ноутбук / ПК (от 901px) --- */
+@media (min-width: 901px) {
+  .header-wrapper {
+    height: 875px;
+    padding: 40px 60px;
+  }
+
+  .header-content {
+    max-width: 600px;
+    padding-top: 100px;
+    text-align: left;
+  }
+
+  nav {
+    display: flex;
+    gap: 20px;
+  }
+
+  .input-group.input-group-sm {
+    width: 300px;
+  }
+
+  .btn-warning {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+  }
+}
+.lang-btn {
+  background-color: transparent;
+  border: 1px solid #ccc;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+.lang-btn:hover,
+.lang-btn:focus {
+  background-color: #e2e6ea;
+  outline: none;
+}
+
+.lang-btn.active {
+  border-color: #007bff;
+  background-color: #cce5ff;
+}

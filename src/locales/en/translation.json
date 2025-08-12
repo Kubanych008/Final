@@ -1,0 +1,961 @@
+{
+  "nav": {
+    "tradein": "TRADE IN",
+    "bicycles": "Bicycles",
+    "parts": "Parts",
+    "equipment": "Equipment",
+    "accessories": "Accessories",
+    "stand": "Bike Stands"
+  },
+  "header": {
+    "title": "Electro<br/>Bicycles",
+    "description": "Cento10 Hybrid is a racing bike with<br/>pedal-assist electric drive,<br/>setting a new high standard in this category",
+    "more": "More details"
+  },
+
+
+  "contact": {
+    "title": "CONTACTS",
+    "address": "Moscow, Dovatora St., 7/8 bldg 1",
+    "email": "order@world-bike.ru",
+    "workdays": "Open daily",
+    "hours": "10:00–20:00",
+    "phone1": "+7 (495) 055-75-86",
+    "phone2": "+7 (965) 142-22-99"
+  },
+
+  "offcanvas": {
+     "title": "Additional Information",
+    "about": "About Us",
+    "workshop": "Workshop",
+    "storage": "Storage",
+    "warranty": "Warranty",
+    "terms": "Terms of Use",
+    "delivery": "Delivery & Payment",
+    "blog": "Blog",
+    "contacts": "Contacts"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "userAgreement": "User Agreement"
+  },
+  "userAgreement": {
+    "title": "USER AGREEMENT",
+    "intro": "This User Agreement defines the terms of use of the website and services of our company. By using our site, you agree to these terms.",
+    "section1": {
+      "title": "1. DEFINITIONS",
+      "items": [
+        "\"Website\" — an internet resource located at bikestore.com",
+        "\"Administration\" — authorized company employees",
+        "\"User\" — a person using this website",
+        "\"Services\" — all types of services provided through the site"
+      ]
+    },
+    "section2": {
+      "title": "2. GENERAL PROVISIONS",
+      "items": [
+        "This agreement regulates the relationship between the Administration and the User",
+        "The Administration has the right to change the terms of the agreement without prior notice",
+        "The User is obliged to regularly check for changes in the agreement",
+        "Continuing to use the site means acceptance of the new terms"
+      ]
+    },
+    "section3": {
+      "title": "3. USER RIGHTS",
+      "items": [
+        "Receiving complete information about products and services",
+        "Placing orders for the purchase of goods",
+        "Receiving consultations from specialists",
+        "Participating in promotions and loyalty programs",
+        "Refusing services at any time"
+      ]
+    },
+    "section4": {
+      "title": "4. USER RESPONSIBILITIES",
+      "items": [
+        "Provide accurate information during registration",
+        "Do not disrupt the website’s functionality",
+        "Do not use automated data collection systems",
+        "Respect copyright for website content",
+        "Pay for ordered products and services on time"
+      ]
+    },
+    "section5": {
+      "title": "5. LIABILITY OF THE PARTIES",
+      "items": [
+        "The Administration is not responsible for temporary unavailability of the site",
+        "The User is responsible for keeping their login credentials secure",
+        "The parties are exempt from liability in force majeure situations",
+        "Disputes are resolved through negotiations or in court"
+      ]
+    },
+    "section6": {
+      "title": "6. TERMS AND CONDITIONS OF SERVICE",
+      "items": [
+        "Services are provided according to technical capabilities",
+        "Service timelines are agreed individually",
+        "Payment is made in accordance with approved tariffs",
+        "Service quality is monitored by company specialists"
+      ]
+    },
+    "section7": {
+      "title": "7. CONFIDENTIALITY PROTECTION",
+      "items": [
+        "Personal data is processed in accordance with the privacy policy",
+        "Data is not shared with third parties without user consent",
+        "Modern information protection methods are used",
+        "The user can request data deletion"
+      ]
+    }
+  },
+  "footer": {
+    "subscribeTitle": "SUBSCRIBE TO OUR NEWSLETTER",
+    "emailPlaceholder": "E-mail",
+    "subscribeButton": "Subscribe",
+    "consentText": "I agree to the processing of personal data",
+    "companyDescription": "World-bikes company specializes in selling products for cycling sports",
+    "catalog": "Catalog",
+    "catalogItems": ["Trade-in", "Bicycles", "Equipment", "Parts", "Bike Stands", "Accessories"],
+    "forCustomers": "For Customers",
+    "customerItems": ["About Us", "Delivery & Payment", "Blog", "Contacts", "Workshop", "Storage", "Warranty"],
+    "contacts": "Contacts",
+    "phone1": "+7(495)055-75-86",
+    "phone2": "+7(965)142-22-99",
+    "address": "Moscow, Dovatora St., 7/8 bldg. 1",
+    "email": "order@world-bike.ru",
+    "copyright": "© 2023 WORLD BIKE",
+    "userAgreement": "User Agreement",
+    "modal": {
+      "thankYou": "THANK YOU FOR",
+      "subscription": "SUBSCRIBING!",
+      "pleaseEnterEmail": "Please enter email",
+      "pleaseConfirmConsent": "Please confirm consent to data processing"
+    }
+  },
+  "bikes": {
+    "extremeRidingLine1": "Extreme",
+    "extremeRidingLine2": "mountain bike",
+    "extremeRidingLine3": "riding",
+    "professionalBikesLine1": "Bicycles",
+    "professionalBikesLine2": "for professionals",
+    "longRideLine1": "Long ride",
+    "longRideLine2": "on a road bike",
+    "moreDetails": "More details"
+  },
+  "navigation": {
+    "home": "Home",
+    "contacts": "Contacts"
+  },
+  "contacts": {
+    "title": "CONTACTS",
+    "storeAddress": "Store Address:",
+    "address": "Russia, Moscow, Dovatora St., 7/8 с1",
+    "workingHours": "Working Hours:",
+    "schedule": "Monday — Sunday from 10:00 AM to 8:00 PM",
+    "noWeekends": "NO WEEKENDS",
+    "phone": "Phone:",
+    "email": "E-mail:",
+    "orders": "orders",
+    "information": "information",
+    "wholesale": "wholesale",
+    "legalInfo": "Legal Information:",
+    "companyName": "Company Name:",
+    "companyFullName": "IE NEGREBIN VLADISLAV VYACHESLAVOVICH",
+    "inn": "TIN:",
+    "ogrn": "PSRN:",
+    "bik": "BIC:",
+    "actualAddress": "Actual Address:",
+    "legalAddress": "Legal Address:",
+    "bankAccount": "Bank Account:",
+    "bank": "Bank:",
+    "bankName": "TINKOFF BANK JSC",
+    "corrAccount": "Correspondent Account:"
+  },
+  "contactForm": {
+    "title": "CONTACT US\nFOR ANY QUESTIONS",
+    "phonePlaceholder": "Phone",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Email",
+    "messagePlaceholder": "Message",
+    "submitButton": "ASK A QUESTION",
+    "successMessage": "Thank you for your message! We will contact you shortly.",
+    "errorMessage": "Please fill in all required fields."
+  },
+  "faq": {
+    "title": "FREQUENTLY ASKED QUESTIONS",
+    "questions": [
+      {
+        "question": "Why are we in the top zone of the product shown in the picture?",
+        "answer": "We work only with verified suppliers and offer high-quality products. Our team carefully selects each product to provide you with the best choice of bicycles and accessories. We monitor market trends and offer the most current models."
+      },
+      {
+        "question": "Where can I view my purchase receipt?",
+        "answer": "An electronic receipt is sent to your specified email address immediately after payment. You can also find information about all your purchases in your personal account on our website. If necessary, our consultants will help you find the information you need."
+      },
+      {
+        "question": "How can I return a product?",
+        "answer": "Product returns are possible within 14 days of purchase according to consumer protection law. The product must be in unused condition, with preserved packaging and all components. To process a return, contact our consultants."
+      },
+      {
+        "question": "Will you replenish stock for items marked as 'out of stock'?",
+        "answer": "Yes, we regularly replenish our inventory. Popular models arrive every 2-3 weeks. You can leave a request for the item you're interested in, and we'll notify you of its arrival by email or SMS."
+      },
+      {
+        "question": "What types of delivery do you work with?",
+        "answer": "We offer several delivery options: courier delivery in Moscow and region (1-2 days), delivery by Russian Post throughout the country (3-7 days), pickup from our stores (free), as well as express delivery on the day of order for Moscow."
+      },
+      {
+        "question": "Do you provide warranty on bicycles?",
+        "answer": "Yes, all bicycles come with official manufacturer warranty from 12 to 24 months depending on the model. The warranty covers manufacturing defects. We also have our own service center for maintenance and repairs."
+      },
+      {
+        "question": "Can I order a bicycle on credit or installments?",
+        "answer": "Yes, we work with several partner banks and offer credit for up to 24 months, as well as interest-free installments for 6-12 months. The application process is online, and decisions are made within minutes."
+      }
+    ]
+  },
+   "equipment": {
+    "title": "EQUIPMENT"
+  },
+  "modal": {
+    "details": "Product Details",
+    "description": "Description",
+    "features": "Features",
+    "colors": "Available Colors",
+    "reviews": "{{count}} reviews",
+    "noImage": "Product image"
+  },
+  "products": {
+    "1": {
+      "name": "Rudy Project Airstorm Lime Blue White Gloss",
+      "description": "Professional cycling helmet with excellent ventilation and lightweight design. Perfect for road races and long rides.",
+      "features": [
+        "Weight: 230g",
+        "Material: polycarbonate",
+        "23 ventilation holes",
+        "RSR9 adjustment system"
+      ],
+      "colors": ["Lime/Blue", "White", "Black"]
+    },
+    "2": {
+      "name": "Rudy Project Propel Blue Orange Matt",
+      "description": "Aerodynamic helmet for triathlon and road racing. Minimal air resistance and maximum protection.",
+      "features": [
+        "Weight: 280g",
+        "Aerodynamic design",
+        "12 ventilation channels",
+        "Magnetic buckle"
+      ],
+      "colors": ["Blue/Orange", "Black", "White"]
+    },
+    "3": {
+      "name": "Rudy Project Avenger Titanium Lime Matt",
+      "description": "Professional MTB helmet with extended rear protection. Great for extreme cycling.",
+      "features": [
+        "Weight: 350g",
+        "Extended protection",
+        "18 ventilation holes",
+        "Removable chin guard"
+      ],
+      "colors": ["Titanium/Lime", "Black", "Red"]
+    },
+    "4": {
+      "name": "Fox Racing Speedframe Pro Black Pink",
+      "description": "High-tech enduro helmet with MIPS protection. Provides excellent ventilation and comfort on long descents.",
+      "features": [
+        "Weight: 390g",
+        "MIPS protection",
+        "14 ventilation holes",
+        "Removable chin guard",
+        "Magnetic goggles"
+      ],
+      "colors": ["Black/Pink", "White", "Yellow", "Blue"]
+    },
+    "5": {
+      "name": "Specialized S-Works Evade III",
+      "description": "Top aerodynamic helmet for professional racers. Used by WorldTour teams.",
+      "features": [
+        "Weight: 275g",
+        "WindTunnel tested",
+        "10 ventilation channels",
+        "ANGi crash sensor ready"
+      ],
+      "colors": ["Black", "White", "Team colors"]
+    },
+    "6": {
+      "name": "Giro Syntax MIPS Road Helmet",
+      "description": "Mid-level road helmet with MIPS technology. Great value for money.",
+      "features": [
+        "Weight: 310g",
+        "MIPS protection",
+        "25 ventilation holes",
+        "Roc Loc 5 Air system"
+      ],
+      "colors": ["Matte Black", "White/Silver", "Blue"]
+    },
+    "7": {
+      "name": "Bell Super DH MIPS Full Face",
+      "description": "Full-face helmet for downhill and freeride. Maximum protection for extreme riding.",
+      "features": [
+        "Weight: 1100g",
+        "MIPS protection",
+        "Removable chin guard",
+        "15 ventilation holes",
+        "Goggle strap grippers"
+      ],
+      "colors": ["Matte Black", "White/Red", "Blue/Green"]
+    },
+    "8": {
+      "name": "POC Tectal Race SPIN",
+      "description": "Trail helmet with unique SPIN technology for added protection against rotational impacts.",
+      "features": [
+        "Weight: 340g",
+        "SPIN technology",
+        "18 ventilation holes",
+        "Recco reflector",
+        "Aramid penetration protection"
+      ],
+      "colors": ["Uranium Black", "Hydrogen White", "Fluorescent Orange"]
+    },
+    "9": {
+      "name": "Kask Protone Icon Road Helmet",
+      "description": "Italian premium helmet used by professional teams. Perfect aerodynamics and ventilation.",
+      "features": [
+        "Weight: 230g",
+        "MIT technology",
+        "37 ventilation holes",
+        "Eco leather chin strap",
+        "Reflective decals"
+      ],
+      "colors": ["Black", "White", "Team Sky Blue", "Red"]
+    },
+    "10": {
+      "name": "Troy Lee Designs A2 MIPS",
+      "description": "Stylish trail helmet with bright designs from legendary Troy Lee Designs brand.",
+      "features": [
+        "Weight: 380g",
+        "MIPS protection",
+        "16 ventilation holes",
+        "TLD signature graphics",
+        "Adjustable visor"
+      ],
+      "colors": ["Decoy Black/Red", "Starburst White/Gold", "Dropout Blue/Yellow"]
+    },
+    "11": {
+      "name": "Smith Network MIPS Urban",
+      "description": "Urban helmet for commuting and casual riding. Stylish design for everyday use.",
+      "features": [
+        "Weight: 295g",
+        "MIPS protection",
+        "21 ventilation holes",
+        "VaporFit system",
+        "Reflective details"
+      ],
+      "colors": ["Matte Black", "Matte Cement", "Matte Indigo", "Matte Sage"]
+    },
+    "12": {
+      "name": "Oakley DRT5 Trail Helmet",
+      "description": "Aggressive design trail helmet from Oakley. Optimized for Oakley eyewear.",
+      "features": [
+        "Weight: 350g",
+        "16 ventilation holes",
+        "BOA fit system",
+        "Oakley eyewear integration",
+        "Removable visor"
+      ],
+      "colors": ["Blackout", "White", "Atomic Orange", "Electric Shade"]
+    }
+  },
+  "bikes": {
+    "extremeRidingLine1": "Extreme",
+    "extremeRidingLine2": "mountain biking",
+    "extremeRidingLine3": "off-road",
+    "moreDetails": "More details",
+    "professionalBikesLine1": "Bicycles",
+    "professionalBikesLine2": "for professionals",
+    "longRideLine1": "Long-distance",
+    "longRideLine2": "rides",
+    "title": "New arrivals",
+    "discount": "DISCOUNT",
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "prevPage": "Previous page",
+    "nextPage": "Next page",
+    "closeModal": "Close",
+    "specs": "Specifications",
+    "frame": "Frame",
+    "weight": "Weight",
+    "groupset": "Groupset",
+    "wheels": "Wheels",
+    "brakes": "Brakes",
+    "warranty": "Warranty",
+    "sizes": "Sizes",
+    "colors": "Colors",
+    "countries": {
+      "IT": "Italy",
+      "US": "USA"
+    },
+    "1": {
+      "name": "BMC ACE Premium",
+      "frame": "Carbon BMC ACE Premium",
+      "weight": "6.8 kg",
+      "groupset": "Shimano Dura-Ace Di2",
+      "wheels": "DT Swiss ARC 1100",
+      "brakes": "Hydraulic disc brakes",
+      "warranty": "2 years"
+    },
+    "2": {
+      "name": "Specialized S-Works",
+      "frame": "S-Works FACT 12r Carbon",
+      "weight": "7.2 kg",
+      "groupset": "Shimano Dura-Ace",
+      "wheels": "Roval CLX 50",
+      "brakes": "Hydraulic disc brakes",
+      "warranty": "2 years"
+    },
+    "3": {
+      "name": "Trek OCLV",
+      "frame": "OCLV 700 Series Carbon",
+      "weight": "7.0 kg",
+      "groupset": "SRAM Red eTap AXS",
+      "wheels": "Bontrager Aeolus RSL 37",
+      "brakes": "Hydraulic disc brakes",
+      "warranty": "2 years"
+    },
+    "colors": {
+      "green_white": "Green/White",
+      "black_red": "Black/Red",
+      "black_matte": "Matte Black",
+      "pearl_white": "Pearl White",
+      "black_white": "Black/White",
+      "blue_metallic": "Blue Metallic"
+    }
+  },
+   "advantages": {
+    "title": "Advantages",
+    "list": [
+      {
+        "title": "FREE DELIVERY",
+        "description": "We deliver orders for free throughout the city on orders over 2000 rubles"
+      },
+      {
+        "title": "DISCOUNTS AND BONUSES",
+        "description": "Regular promotions and discounts for loyal customers, bonus program"
+      },
+      {
+        "title": "NO MIDDLEMEN",
+        "description": "We work directly with manufacturers, allowing us to keep prices low"
+      },
+      {
+        "title": "ONLINE PAYMENT",
+        "description": "We accept all types of payments: cash, bank cards, e-wallets"
+      }
+    ],
+    "button": "Learn more"
+  },
+  "mountainBikes": {
+    "title": "MOUNTAIN\nBIKES",
+    "description": "Mountain bikes are durable bicycles and active components in all leading fashions. They usually come with modern cycling suspension systems, making them suitable for various terrains in comfort.",
+    "button": "Catalog",
+    "features": [
+      {
+        "title": "FRAME",
+        "description": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout."
+      },
+      {
+        "title": "ON-BOARD COMPUTER",
+        "description": "The point of using lorem ipsum is that it has a more-or-less normal distribution of letters, as opposed to using."
+      },
+      {
+        "title": "TRANSMISSION",
+        "description": "Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text."
+      },
+      {
+        "title": "EQUIPMENT",
+        "description": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical."
+      }
+    ]
+  },
+    "about": {
+    "gallery":{
+      "title": "Gallery"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "about": "About"
+    },
+    "title": "About Us",
+    "headerSpan": "Bicycle",
+    "headerRest": "is not just a means of transportation!",
+    "sections": {
+      "storage": {
+        "title": "Storage",
+        "text": "Love riding? Then love parking your bike in your apartment for the winter or leave it with us for storage and service.",
+        "link": "Learn more"
+      },
+      "workshop": {
+        "title": "Bike Workshop",
+        "text": "If you bought a bike in our store, don’t worry about setup — we will handle it during pre-sale preparation.",
+        "link": "Learn more"
+      },
+      "warranty": {
+        "title": "Warranty",
+        "text": "Our store helps with warranty requests for all brands. Contact us directly.",
+        "link": "Learn more"
+      }
+    },
+    "aboutWords": {
+      "title": "A FEW WORDS ABOUT US AND OUR WORK",
+      "text1": "A bicycle is not just transport. For us, it’s life, freedom, and adventure.",
+      "text2": "We love what we do and want you to love bicycles just as much."
+    },
+    "ad": {
+      "title": "WE HAVE COLLECTED THE BEST FROM THE BICYCLE WORLD FOR YOU",
+      "text1": "World-Bike specializes in selling and servicing bicycles, parts, accessories, and gear.",
+      "text2": "We only offer premium quality products. And we’ll build a unique custom bike especially for you on order."
+    },
+    "brands": {
+      "title": "We are official dealers of top brands:",
+      "bikesTitle": "Bicycles",
+      "bikes": [
+        "BMC",
+        "Cervélo",
+        "Cipollini",
+        "Sün",
+        "Early Rider",
+        "Giant",
+        "Look",
+        "Orbea",
+        "Pinarello",
+        "Scott",
+        "Wilier",
+        "Officine Mattio"
+      ],
+      "accessoriesTitle": "Accessories",
+      "accessories": [
+        "SKS",
+        "Selle Royal",
+        "Elite",
+        "Crank Brothers",
+        "Salomon",
+        "Garmin",
+        "Look",
+        "Wellgo",
+        "Pedros",
+        "Fizik",
+        "Blackburn",
+        "Sigma Sport",
+        "Tacx"
+      ],
+      "partsTitle": "Parts",
+      "parts": [
+        "Shimano",
+        "SRAM",
+        "Campagnolo",
+        "FSA",
+        "Ritchey",
+        "Truvativ",
+        "Race Face",
+        "Mavic",
+        "DT Swiss",
+        "Fulcrum",
+        "Continental",
+        "Schwalbe",
+        "Maxxis",
+        "Hutchinson",
+        "Magura",
+        "Hope",
+        "Hayes",
+        "Tektro",
+        "Avid",
+        "TRP",
+        "Jagwire"
+      ]
+    },
+    "contact": {
+      "title": "Contacts",
+      "questions": "Have questions?",
+      "call": "Call us at",
+      "phone": "+996 (550) 01 14 78",
+      "invite": "We are at your service! And of course, visit our store to see the products in person, evaluate quality, and make the right choice!"
+    },
+    "team": {
+      "title": "WORLD-BIKE IS FIRST AND FOREMOST A TEAM!",
+      "text": "All our employees are former professional cyclists, champions and prize-winners of European and Russian competitions, members of the national team. Rest assured, if anyone can provide you with truly professional advice, it’s them.",
+      "helpTitle": "World-Bike consultants will help you with any question:",
+      "helpPoints": [
+        "Selecting a bike according to your height, weight, riding style, and purchase goals;",
+        "Assistance in choosing parts, accessories, and gear;",
+        "Consultations on any topic related to sports."
+      ]
+    },
+    "legal": {
+      "nameTitle": "Name:",
+      "name": "Sole Proprietor Netrebin Vladislav Vyacheslavovich",
+      "inn": "402573939444",
+      "ogrn": "317402700004683",
+      "addressesTitle": "Addresses:",
+      "addressActualTitle": "Actual address:",
+      "addressActual": "Moscow, Dovatora St., Building 7/8, Office 1",
+      "addressLegalTitle": "Legal address:",
+      "addressLegal": "Moscow, Dovatora St., Building 7/8, Office 1",
+      "bankTitle": "Bank details:",
+      "accountTitle": "Account number:",
+      "account": "4080281080000085888",
+      "bankName": "Tinkoff Bank JSC",
+      "correspondentTitle": "Correspondent account:",
+      "correspondent": "30101810145250000974",
+      "bikTitle": "BIC:",
+      "bik": "044525974"
+    }
+  },
+  "workshop": {
+    "title": "Workshop",
+    "homeLink": "Home /",
+    "description1": "If you bought a bike in our store, you don't have to worry about tuning and inspection, since we do it as part of pre-sale preparation. But if you've ridden for a season and your iron horse looks and behaves worn out, we will gladly bring it back in order. Our workshop operates daily and performs not only routine maintenance but also repairs of any complexity.",
+    "description2": "Excellent equipment and experienced specialists ensure the shortest repair time. Whatever the breakdown, the large number of parts and components in stock will quickly return your bike to working condition. We service mountain, road, and city bikes.",
+    "description3": "Being professional cyclists, our company's masters quickly and clearly identify the fault and offer the most effective repair method. Very soon your bike will be back on the road.",
+    "mainServicesTitle": "Main Service Prices",
+    "additionalServicesTitle": "Additional Services"
+  },
+  "worksShop": [
+    { "work": "Diagnostics", "priceWork": "Free" },
+    { "work": "Maintenance", "priceWork": "2500 som" },
+    { "work": "Bike wash", "priceWork": "1500 som" },
+    { "work": "Brake adjustment", "priceWork": "1200 som" },
+    { "work": "Gear adjustment", "priceWork": "1000 som" },
+    { "work": "Chain cleaning and lubrication", "priceWork": "800 som" },
+    { "work": "Brake bleeding", "priceWork": "1800 som" },
+    { "work": "Tube replacement", "priceWork": "600 som" },
+    { "work": "Wheel truing", "priceWork": "1000 som" },
+    { "work": "Brake pad replacement", "priceWork": "900 som" }
+  ],
+  "serviceData": [
+    {
+      "title": "Fork",
+      "items": [
+        { "name": "Fork stem shortening", "price": 600 },
+        { "name": "One-time anchor installation", "price": 300 },
+        { "name": "Anchor removal", "price": 300 },
+        { "name": "Air fork pumping", "price": 100 },
+        { "name": "Single crown fork removal/installation", "price": 800 },
+        { "name": "Rear shock pumping", "price": 100 }
+      ]
+    },
+    {
+      "title": "Steering",
+      "items": [
+        { "name": "Steering column replacement/installation", "price": 700 },
+        { "name": "Steering adjustment", "price": 400 },
+        { "name": "Stem replacement", "price": 350 },
+        { "name": "Handlebar installation/replacement", "price": 500 },
+        { "name": "Grips replacement/installation", "price": 200 }
+      ]
+    },
+    {
+      "title": "Drive repair",
+      "items": [
+        { "name": "Front derailleur adjustment", "price": 400 },
+        { "name": "Rear derailleur adjustment", "price": 400 },
+        { "name": "Chain replacement", "price": 350 },
+        { "name": "Transmission cleaning and lubrication", "price": 600 },
+        { "name": "Cassette replacement", "price": 500 },
+        { "name": "Crankset replacement", "price": 700 }
+      ]
+    },
+    {
+      "title": "Additional equipment (accessories)",
+      "items": [
+        { "name": "Kickstand installation", "price": 300 },
+        { "name": "Fenders installation", "price": 400 },
+        { "name": "Rack installation", "price": 500 },
+        { "name": "Bike computer installation", "price": 450 },
+        { "name": "Lights and indicators installation", "price": 350 }
+      ]
+    }
+  ],
+   "storage": {
+    "breadcrumb": {
+      "home": "Home",
+      "active": "Bike Storage"
+    },
+    "title": "BIKE STORAGE",
+    "description": "Love riding? Then love parking your bike in the apartment for winter or entrust it to us for storage and maintenance. Typical winter bike storage for most people takes up space in corridors, attics, and balconies, and also significantly damages the bike and its components. Storing a bike in the apartment often turns into a big problem. We value you, dear customers, and offer to solve this problem.",
+    "cards": {
+      "card1": {
+        "title": "Bike storage for 6 months\nfrom October to April only 5,000 ₽",
+        "desc": "Comprehensive technical maintenance\nof the bike as a gift (worth 3500 RUB.)"
+      },
+      "card2": {
+        "desc": "Your bike will be stored in a warm and dry room throughout the entire storage period. Before packing, the bike is inspected and lubricated for preservation, and when issued to you, complete technical maintenance is performed."
+      }
+    }
+  },
+   "warranty": {
+    "breadcrumb": {
+      "home": "Home",
+      "active": "Warranty"
+    },
+    "title": "WARRANTY",
+    "intro": [
+      "One of the important components of our online store's work is that the goods sold are certified and backed by the manufacturers' official warranty.",
+      "Also, for the convenience of customers, our store assists in processing warranty claims for all manufacturing brands. In any warranty case, you can contact us directly."
+    ],
+    "brandWarrantiesTitle": "BRAND WARRANTIES",
+    "brands": [
+      { "brand": "BMC", "warranty": "2 years warranty +1 year with website registration" },
+      { "brand": "Kazk", "warranty": "12 months" },
+      { "brand": "Bont", "warranty": "6 months" },
+      { "brand": "Koo", "warranty": "-" },
+      { "brand": "Campagnolo", "warranty": "12 months" },
+      { "brand": "Lightweight", "warranty": "-" },
+      { "brand": "Cervelo", "warranty": "48 months" },
+      { "brand": "Officine Mattio", "warranty": "36 months" },
+      { "brand": "Cipollini", "warranty": "60 months" },
+      { "brand": "Pinarello", "warranty": "24 months + 12 months with website registration" },
+      { "brand": "Colnago", "warranty": "24 months" },
+      { "brand": "Runloff", "warranty": "60 months" },
+      { "brand": "Continental", "warranty": "-" },
+      { "brand": "Scion", "warranty": "12 months" },
+      { "brand": "CrankBrothers", "warranty": "-" },
+      { "brand": "Scott", "warranty": "60 months" },
+      { "brand": "Early Rider", "warranty": "12 months" },
+      { "brand": "Selleroyal", "warranty": "12 months" },
+      { "brand": "Easton", "warranty": "-" },
+      { "brand": "Shimano", "warranty": "12 months" },
+      { "brand": "Elite", "warranty": "-" },
+      { "brand": "Sigma", "warranty": "-" },
+      { "brand": "Fox", "warranty": "12 months" },
+      { "brand": "SK5", "warranty": "6 months" },
+      { "brand": "Garmin", "warranty": "24 months" },
+      { "brand": "Tacx", "warranty": "12 months" },
+      { "brand": "Giant", "warranty": "60 months" },
+      { "brand": "Wilier", "warranty": "24 months" }
+    ],
+    "requirementsTitle": "Warranty service requires:",
+    "requirements": [
+      "Damage-free and correctly filled warranty card specifying model and serial number, sale date and seller's stamp;",
+      "Proof of purchase (invoice);",
+      "Complete product set"
+    ],
+    "note": "Please note that upon receipt and payment of the order, the buyer must inspect the product for physical defects (scratches, cracks, chips, etc.) and completeness in the presence of the courier. Claims on these issues after refusal are not accepted.",
+    "nonWarrantyTitle": "Warranty service is NOT provided if:",
+    "nonWarrantyConditions": [
+      "Warranty card was lost or neglected;",
+      "Equipment was unofficially imported into the Russian Federation;",
+      "Product shows signs of mechanical damage or tampering;",
+      "Factory seals are broken;",
+      "Terms of operation, transportation or storage have been violated;",
+      "Product was repaired by unauthorized service personnel;",
+      "Incompatible components were used"
+    ],
+    "footerNote": "Detailed warranty conditions can be found in the product documentation or on the manufacturer's website."
+  },
+    "navigation": {
+    "home": "Home"
+  },
+  "delivery": {
+    "title": "Delivery and Payment",
+    "moscow": "Delivery in Moscow, within MKAD",
+    "region": "Delivery in Moscow Region",
+    "russia": "Delivery to other regions of Russia",
+    "pickup": "Store - pickup point in Moscow",
+    "infoTitle": "DELIVERY INFORMATION",
+    "description1": "The WB online store offers a convenient delivery system. Delivery is available within Moscow inside the MKAD, central Russia, and pickup. None of the delivery options are charged when placing an order.",
+    "description2": "The cyclist in red-blue is delivered assembled and tuned!",
+    "contactInfo": "For questions about transportation and delivery cost, contact operators at:",
+    "moscowInfo1": "Orders up to 30,000 ₽ — 1,500 ₽",
+    "moscowInfo2": "Orders over 30,000 ₽ — free",
+    "moscowInfo3": "Delivery of oversized goods is calculated separately",
+    "moscowInfo4": "Delivery time from 2 days depending on product availability. Courier delivery in Moscow at a convenient time.",
+    "regionInfo1": "Delivery cost in Moscow region: from 2,000 ₽",
+    "regionInfo2": "Exact cost calculated individually",
+    "regionInfo3": "Delivery time: 3-5 business days",
+    "russiaInfo1": "Delivery to regions via transport companies",
+    "russiaInfo2": "Cost calculated individually",
+    "russiaInfo3": "Delivery time: 5-14 business days depending on the region",
+    "pickupInfo1": "Address: Moscow, Velosipednaya St., 123",
+    "pickupInfo2": "Working hours: Mon-Fri 10:00-20:00, Sat-Sun 10:00-18:00",
+    "pickupInfo3": "Pickup is free. Goods ready for pickup 2 hours after order."
+  },
+  "payment": {
+    "infoTitle": "PAYMENT INFORMATION",
+    "cash": "Cash Payment",
+    "bank": "Payment by bank cards",
+    "online": "Online payment",
+    "electronic": "Electronic payment security",
+    "installment": "Installment with Halva card",
+    "delivery": "Payment upon delivery in Russia",
+    "credit": "Purchase on credit",
+    "description": "Several payment methods are available for customer convenience. Below you can find details to choose the most suitable. Any delivery method when ordering via cart or phone.",
+    "cashInfo1": "Cash payment is made upon receipt to the courier or pickup in the store.",
+    "cashInfo2": "Address: Moscow, Dolgorukovskaya St., 78G",
+    "bankInfo1": "We accept Visa, MasterCard, MIR cards",
+    "bankInfo2": "Payment is made via secure connection",
+    "bankInfo3": "No bank commission",
+    "onlineInfo1": "Payment via internet acquiring",
+    "onlineInfo2": "Secure payment using 3D Secure",
+    "onlineInfo3": "Instant payment confirmation",
+    "electronicInfo1": "All payments are protected by SSL certificate",
+    "electronicInfo2": "Card data is not stored on our servers",
+    "electronicInfo3": "Compliant with PCI DSS standards",
+    "installmentInfo1": "Installment up to 12 months without overpayment",
+    "installmentInfo2": "Loan application online",
+    "installmentInfo3": "Requires Halva card from Sovcombank",
+    "deliveryInfo1": "Payment by cash or card upon receipt",
+    "deliveryInfo2": "Prepayment 30% of order cost",
+    "deliveryInfo3": "Available for orders over 10,000 ₽",
+    "creditInfo1": "Credit from partner banks",
+    "creditInfo2": "Application reviewed within 15 minutes",
+    "creditInfo3": "Rate from 9.9% per annum, term up to 5 years"
+  },
+    "navigation": {
+    "home": "Home"
+  },
+  "blog": {
+    "title": "Blog",
+    "category": "#review",
+    "readMore": "Read more",
+    "showMore": "SHOW MORE",
+    "hide": "HIDE",
+    "posts": {
+      "1": {
+        "title": "Pinarello Dogma F carbon cross bike standard model...",
+        "fullDescription": "Detailed information about Pinarello Dogma F..."
+      },
+      "2": {
+        "title": "BMC Kaius 01 perfect racing gravel bike",
+        "fullDescription": "BMC Kaius 01 is a revolutionary approach..."
+      },
+      "3": {
+        "title": "All new racing bikes BMC Fourstroke XC...",
+        "fullDescription": "BMC Fourstroke XC represents the new generation..."
+      },
+      "4": {
+        "title": "Wilier Granturismo SLR road racing bikes",
+        "fullDescription": "Wilier Granturismo SLR embodies Italian..."
+      },
+      "5": {
+        "title": "First rides on new wide cassette Wilier Urta SLR",
+        "fullDescription": "The new Wilier Urta SLR sets new standards..."
+      },
+      "6": {
+        "title": "Wilier Granturismo SLR road racing bikes",
+        "fullDescription": "Continuation of the Granturismo SLR series demonstrates..."
+      }
+    }
+  },
+   "partsSection": {
+    "title": "Spare Parts",
+    "back": "← Back to categories",
+    "featured": [
+      {
+        "name": "Premium Brake Disc",
+        "price": "₽4,500",
+        "description": "High-performance ventilated disc",
+        "image": "https://image.made-in-china.com/202f0j00IBNcDZzhESoQ/Premium-Auto-Spare-Parts-Drilled-Front-Brake-Discs.webp"
+      },
+      {
+        "name": "Oil Filter",
+        "price": "₽850",
+        "description": "Original quality, reliable filtration",
+        "image": "https://tire.ua/image/catalog/articles/Vitano_maslo_filtr.jpg"
+      },
+      {
+        "name": "Spark Plugs",
+        "price": "₽2,800",
+        "description": "Set of iridium spark plugs",
+        "image": "https://www.rollingmoto.ru/upload/iblock/ef7/g8nmej74qrc284fjolx3ncjox6v9aeyj.jpg"
+      },
+      {
+        "name": "Air Filter",
+        "price": "₽1,200",
+        "description": "Effective air cleaning for the engine",
+        "image": "https://img5.lalafo.com/i/posters/api/f7/f6/12/salonnyj-filtr-id-62689934-826282813.jpeg"
+      }
+    ],
+    "categories": {
+      "engine": {
+        "title": "Engine Parts",
+        "description": "Pistons, cylinders, gaskets",
+        "items": [
+          {
+            "name": "High-strength Pistons",
+            "price": "₽8,500",
+            "description": "Forged pistons for high loads",
+            "image": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&h=300&fit=crop"
+          },
+          {
+            "name": "Cylinder Head Gasket",
+            "price": "₽3,200",
+            "description": "Metal cylinder head gasket",
+            "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=400&h=300&fit=crop"
+          },
+          {
+            "name": "Piston Ring Set",
+            "price": "₽4,800",
+            "description": "Complete set for all cylinders",
+            "image": "https://images.unsplash.com/photo-1625047509247-ec30cbbb7929?w=400&h=300&fit=crop"
+          },
+          {
+            "name": "Intake Valves",
+            "price": "₽2,100",
+            "description": "High-strength intake valves",
+            "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=400&h=300&fit=crop"
+          }
+        ]
+      }
+    }
+  },
+    "bikeAccessories": {
+    "title": "Bike Accessories",
+    "subtitle": "High-quality accessories for comfortable riding",
+    "sectionAccessories": "Accessories",
+    "sectionAllProducts": "All Products",
+    "zoom": "👁️ Zoom",
+    "photo": "👁️ Photo"
+  },
+  "products": {
+    "helmet": {
+      "name": "Bicycle Helmet",
+      "description": "Protective helmet with ventilation",
+      "price": "₽2,500"
+    },
+    "lock": {
+      "name": "Bicycle Lock",
+      "description": "High-strength combination lock",
+      "price": "₽1,800"
+    },
+    "lights": {
+      "name": "Bicycle Lights",
+      "description": "LED lights with USB charging",
+      "price": "₽1,200"
+    },
+    "bag": {
+      "name": "Bicycle Bag",
+      "description": "Waterproof frame bag",
+      "price": "₽950"
+    },
+    "gloves": {
+      "name": "Bicycle Gloves",
+      "description": "Sport gloves with protection",
+      "price": "₽750"
+    },
+    "bell": {
+      "name": "Bicycle Bell",
+      "description": "Classic metal bell",
+      "price": "₽350"
+    },
+    "pump": {
+      "name": "Bicycle Pump",
+      "description": "Portable pump with pressure gauge",
+      "price": "₽1,400"
+    },
+    "bottle": {
+      "name": "Bicycle Bottle",
+      "description": "Sports bottle with holder",
+      "price": "₽600"
+    }
+  }
+  
+}
